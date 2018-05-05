@@ -1,1 +1,0 @@
-** Wolfgang: ** Als ein wohlhabender Rentner möchte ich einen sorgenfreien Lebensabend, damit ich mich auf das Wesentliche konzentrieren kann.
