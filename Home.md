@@ -1,1 +1,3 @@
-Welcome to the pflege-digital wiki!
+Welcome to the Care Home wiki!
+
+[[Steckbrie]]
