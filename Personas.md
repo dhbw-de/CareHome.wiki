@@ -18,7 +18,7 @@ Image, Name  | Demographics                                   |   Psychographics
 
 Image, Name  | Demographics                                   |   Psychographics    | Need/Goal
 -------------|------------------------------------------------|---------------------|----------------------
-**Anne** ![photo]( https://images.pexels.com/photos/785667/pexels-photo-785667.jpeg?cs=srgb&dl=adolescent-adult-attractive-785667.jpg&fm=jpg?auto=compress&cs=tinysrgb&h=350) | 37 Jahre, Sachbearbeiterin Personalabteilung (Budget: 2.000 EUR) | kinderfreundlich, gesellig, technikaffin, extrovertiert, sportlich | wohnen in Gesellschaft, Sportangebot, alles in der Nähe = Zeitersparnis
+**Anne** ![photo]( https://images.pexels.com/photos/785667/pexels-photo-785667.jpeg?cs=srgb&dl=adolescent-adult-attractive-785667.jpg&fm=jpg?auto=compress&cs=tinysrgb&h=350) | 37 Jahre, Sachbearbeiterin Personalabteilung (Budget: 3.100 EUR) | kinderfreundlich, gesellig, technikaffin, extrovertiert, sportlich | wohnen in Gesellschaft, Sportangebot, alles in der Nähe = Zeitersparnis
 
 
 ## Person 4
