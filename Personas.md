@@ -11,4 +11,4 @@ Image, Name  | Demographics                                   |   Psychographics
 
 Image, Name  | Demographics                                   |   Psychographics    | Need/Goal
 -------------|------------------------------------------------|---------------------|----------------------
-**Familie Friedrich** ![photo](https://www.pexels.com/photo/children-daughter-family-father-46252/) | Vater: Büroangestellter (Budget: 2.800 EUR), Mutter: Minijob (450 EUR), 2 Kinder (10 Jahre, 12 Jahre), 4-Zimmer Wohnung, technik- und internetaffin | offen gegenüber allen Generationen, gesellig | 
+**Familie Friedrich** ![photo](https://images.pexels.com/photos/46252/family-kids-happy-people-46252.jpeg?cs=srgb&dl=children-christmas-daughter-46252.jpg&fm=jpg?auto=compress&cs=tinysrgb&h=350) | Vater: Büroangestellter (Budget: 2.800 EUR), Mutter: Minijob (450 EUR), 2 Kinder (10 Jahre, 12 Jahre), 4-Zimmer Wohnung, technik- und internetaffin | offen gegenüber allen Generationen, gesellig | 
