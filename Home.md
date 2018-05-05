@@ -7,3 +7,5 @@ Welcome to the Care Home wiki!
 [[User Stories]]
 
 [[Business Canvas]]
+
+[[Schnipsel]]
