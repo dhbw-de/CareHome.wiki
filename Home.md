@@ -5,3 +5,5 @@ Welcome to the Care Home wiki!
 [[Personas]]
 
 [[User Stories]]
+
+[[Business Canvas]]
